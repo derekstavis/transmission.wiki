@@ -41,7 +41,7 @@ trac. The deadline for the patch set to be posted is April 1st.
 The following items are covered in this first milestone:
 
 * HeaderBar redesign
-  * Open button
+  * Open button (with popover, as proposed)
   * Create button
   * Start/Pause button
   * Title with subtitle being the current filter (Active, Paused, Seeding)
@@ -56,8 +56,6 @@ The following items are covered in this first milestone:
 
 * Application Menu
   * Following order:
-    * Open URL...
-    * __Separator__
     * Start All
     * Stop All
     * __Separator__
