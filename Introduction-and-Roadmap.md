@@ -56,6 +56,8 @@ The following items are covered in this first milestone:
 
 * Application Menu
   * Following order:
+    * Open URL...
+    * __Separator__
     * Start All
     * Stop All
     * __Separator__
